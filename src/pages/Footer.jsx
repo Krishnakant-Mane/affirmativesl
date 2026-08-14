@@ -5,7 +5,7 @@ const Footer = () => {
     <footer className="relative bg-[#0B1528] text-white py-12 md:py-20 overflow-hidden font-sans">
       
       {/* Giant Background Text */}
-      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[8rem] sm:text-[12rem] md:text-[20rem] lg:text-[25rem] font-extrabold text-white/[0.2] whitespace-nowrap pointer-events-none select-none tracking-tight" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-[8rem] sm:text-[12rem] md:text-[20rem] lg:text-[25rem] font-extrabold text-white/[0.4] whitespace-nowrap pointer-events-none select-none tracking-tight" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
         ASL
       </div>
       
@@ -18,7 +18,7 @@ const Footer = () => {
             <img src="/ASLogo.png" alt="Horizon Logo" className="h-9 md:h-12 object-contain" />
           </div>
           <p className="text-gray-300 text-[14px] leading-relaxed font-sans max-w-md">
-            Protection engineered around your world. Horizon General Insurance provides health, motor, marine, fire, liability and cargo coverage for people and enterprises who refuse to compromise.
+            Protection engineered around your world. ASL General Insurance provides health, motor, marine, fire, liability and cargo coverage for people and enterprises who refuse to compromise.
           </p>
         </div>
         
